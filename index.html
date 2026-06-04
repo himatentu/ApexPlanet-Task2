@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Contact Form & To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2>My Website</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#tasks">Tasks</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Responsive Web Project</h1>
+        <p>Contact Form Validation & Dynamic To-Do List</p>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Contact Form -->
+        <div class="card" id="contact">
+
+            <h2>Contact Form</h2>
+
+            <form id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter Your Name"
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter Your Email"
+                >
+
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Enter Your Message"
+                ></textarea>
+
+                <button type="submit">
+                    Submit
+                </button>
+
+                <p id="error"></p>
+
+            </form>
+
+        </div>
+
+        <!-- To-Do List -->
+        <div class="card" id="tasks">
+
+            <h2>To-Do List</h2>
+
+            <div class="todo-input">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter a Task"
+                >
+
+                <button onclick="addTask()">
+                    Add Task
+                </button>
+
+            </div>
+
+            <ul id="taskList"></ul>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Responsive Web Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
